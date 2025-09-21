@@ -1,0 +1,510 @@
+2025-09-20 16:46:32,404 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 16:46:32,458 - backend.db_helper - INFO - Fetching expenses for date: 9999-08-02
+2025-09-20 16:46:32,466 - backend.db_helper - INFO - Fetching expenses for date: 1985-08-02
+2025-09-20 16:46:32,473 - backend.db_helper - INFO - Inserting expense for date: 2024-08-10
+2025-09-20 16:46:32,492 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-10
+2025-09-20 16:46:32,503 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-10
+2025-09-20 16:46:32,510 - backend.db_helper - INFO - Deleting expenses for date: 1999-01-01
+2025-09-20 16:46:32,516 - backend.db_helper - INFO - Fetching expenses for date: 1999-01-01
+2025-09-20 16:46:32,521 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:46:32,528 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:46:32,534 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-11
+2025-09-20 16:46:32,539 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-11
+2025-09-20 16:46:32,543 - backend.db_helper - INFO - Inserting expense for date: 2024-08-12
+2025-09-20 16:46:32,547 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-12
+2025-09-20 16:46:32,551 - backend.db_helper - INFO - Inserting expense for date: 2024-08-13
+2025-09-20 16:46:32,554 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-13
+2025-09-20 16:46:32,559 - backend.db_helper - INFO - Inserting expense for date: 2024-08-14
+2025-09-20 16:46:32,562 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-14
+2025-09-20 16:46:32,566 - backend.db_helper - INFO - Inserting expense for date: 2024-08-15
+2025-09-20 16:46:32,570 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 16:46:32,574 - backend.db_helper - INFO - Fetching expense summary for date: 1990-01-01 to date: 1990-01-31
+2025-09-20 16:46:32,578 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:46:32,581 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:46:32,587 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 16:47:35,139 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 16:47:35,182 - backend.db_helper - INFO - Fetching expenses for date: 9999-08-02
+2025-09-20 16:47:35,189 - backend.db_helper - INFO - Fetching expenses for date: 1985-08-02
+2025-09-20 16:47:35,199 - backend.db_helper - INFO - Inserting expense for date: 2024-08-10
+2025-09-20 16:47:35,211 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-10
+2025-09-20 16:47:35,221 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-10
+2025-09-20 16:47:35,231 - backend.db_helper - INFO - Deleting expenses for date: 1999-01-01
+2025-09-20 16:47:35,238 - backend.db_helper - INFO - Fetching expenses for date: 1999-01-01
+2025-09-20 16:47:35,243 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:47:35,249 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:47:35,254 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-11
+2025-09-20 16:47:35,259 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-11
+2025-09-20 16:47:35,264 - backend.db_helper - INFO - Inserting expense for date: 2024-08-12
+2025-09-20 16:47:35,270 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-12
+2025-09-20 16:47:35,277 - backend.db_helper - INFO - Inserting expense for date: 2024-08-13
+2025-09-20 16:47:35,285 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-13
+2025-09-20 16:47:35,297 - backend.db_helper - INFO - Inserting expense for date: 2024-08-14
+2025-09-20 16:47:35,309 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-14
+2025-09-20 16:47:35,313 - backend.db_helper - INFO - Inserting expense for date: 2024-08-15
+2025-09-20 16:47:35,318 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 16:47:35,323 - backend.db_helper - INFO - Fetching expense summary for date: 1990-01-01 to date: 1990-01-31
+2025-09-20 16:47:35,333 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:47:35,341 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:47:35,349 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 16:48:56,754 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 16:48:56,793 - backend.db_helper - INFO - Fetching expenses for date: 9999-08-02
+2025-09-20 16:48:56,805 - backend.db_helper - INFO - Fetching expenses for date: 1985-08-02
+2025-09-20 16:48:56,813 - backend.db_helper - INFO - Inserting expense for date: 2024-08-10
+2025-09-20 16:48:56,822 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-10
+2025-09-20 16:48:56,830 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-10
+2025-09-20 16:48:56,837 - backend.db_helper - INFO - Deleting expenses for date: 1999-01-01
+2025-09-20 16:48:56,843 - backend.db_helper - INFO - Fetching expenses for date: 1999-01-01
+2025-09-20 16:48:56,851 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:48:56,858 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:48:56,865 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-11
+2025-09-20 16:48:56,871 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-11
+2025-09-20 16:48:56,878 - backend.db_helper - INFO - Inserting expense for date: 2024-08-12
+2025-09-20 16:48:56,882 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-12
+2025-09-20 16:48:56,886 - backend.db_helper - INFO - Inserting expense for date: 2024-08-13
+2025-09-20 16:48:56,890 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-13
+2025-09-20 16:48:56,894 - backend.db_helper - INFO - Inserting expense for date: 2024-08-14
+2025-09-20 16:48:56,898 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-14
+2025-09-20 16:48:56,902 - backend.db_helper - INFO - Inserting expense for date: 2024-08-15
+2025-09-20 16:48:56,906 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 16:48:56,914 - backend.db_helper - INFO - Fetching expense summary for date: 1990-01-01 to date: 1990-01-31
+2025-09-20 16:48:56,918 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:48:56,922 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:48:56,926 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 16:51:26,450 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 16:51:26,485 - backend.db_helper - INFO - Fetching expenses for date: 9999-08-02
+2025-09-20 16:51:26,493 - backend.db_helper - INFO - Fetching expenses for date: 1985-08-02
+2025-09-20 16:51:26,502 - backend.db_helper - INFO - Inserting expense for date: 2024-08-10
+2025-09-20 16:51:26,514 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-10
+2025-09-20 16:51:26,523 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-10
+2025-09-20 16:51:26,529 - backend.db_helper - INFO - Deleting expenses for date: 1999-01-01
+2025-09-20 16:51:26,535 - backend.db_helper - INFO - Fetching expenses for date: 1999-01-01
+2025-09-20 16:51:26,543 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:51:26,551 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:51:26,559 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-11
+2025-09-20 16:51:26,566 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-11
+2025-09-20 16:51:26,573 - backend.db_helper - INFO - Inserting expense for date: 2024-08-12
+2025-09-20 16:51:26,581 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-12
+2025-09-20 16:51:26,588 - backend.db_helper - INFO - Inserting expense for date: 2024-08-13
+2025-09-20 16:51:26,595 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-13
+2025-09-20 16:51:26,602 - backend.db_helper - INFO - Inserting expense for date: 2024-08-14
+2025-09-20 16:51:26,609 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-14
+2025-09-20 16:51:26,615 - backend.db_helper - INFO - Inserting expense for date: 2024-08-15
+2025-09-20 16:51:26,619 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 16:51:26,622 - backend.db_helper - INFO - Fetching expense summary for date: 1990-01-01 to date: 1990-01-31
+2025-09-20 16:51:26,627 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:51:26,635 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:51:26,640 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 16:52:24,657 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 16:52:24,692 - backend.db_helper - INFO - Fetching expenses for date: 9999-08-02
+2025-09-20 16:52:24,703 - backend.db_helper - INFO - Fetching expenses for date: 1985-08-02
+2025-09-20 16:52:24,714 - backend.db_helper - INFO - Inserting expense for date: 2024-08-10
+2025-09-20 16:52:24,726 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-10
+2025-09-20 16:52:24,735 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-10
+2025-09-20 16:52:24,741 - backend.db_helper - INFO - Deleting expenses for date: 1999-01-01
+2025-09-20 16:52:24,749 - backend.db_helper - INFO - Fetching expenses for date: 1999-01-01
+2025-09-20 16:52:24,757 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:52:24,764 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:52:24,770 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-11
+2025-09-20 16:52:24,780 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-11
+2025-09-20 16:52:24,784 - backend.db_helper - INFO - Inserting expense for date: 2024-08-12
+2025-09-20 16:52:24,788 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-12
+2025-09-20 16:52:24,791 - backend.db_helper - INFO - Inserting expense for date: 2024-08-13
+2025-09-20 16:52:24,795 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-13
+2025-09-20 16:52:24,800 - backend.db_helper - INFO - Inserting expense for date: 2024-08-14
+2025-09-20 16:52:24,804 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-14
+2025-09-20 16:52:24,808 - backend.db_helper - INFO - Inserting expense for date: 2024-08-15
+2025-09-20 16:52:24,813 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 16:52:24,818 - backend.db_helper - INFO - Fetching expense summary for date: 1990-01-01 to date: 1990-01-31
+2025-09-20 16:52:24,825 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:52:24,834 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:52:24,837 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 16:53:59,444 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 16:53:59,478 - backend.db_helper - INFO - Fetching expenses for date: 9999-08-02
+2025-09-20 16:53:59,484 - backend.db_helper - INFO - Fetching expenses for date: 1985-08-02
+2025-09-20 16:53:59,492 - backend.db_helper - INFO - Inserting expense for date: 2024-08-10
+2025-09-20 16:53:59,500 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-10
+2025-09-20 16:53:59,507 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-10
+2025-09-20 16:53:59,513 - backend.db_helper - INFO - Deleting expenses for date: 1999-01-01
+2025-09-20 16:53:59,519 - backend.db_helper - INFO - Fetching expenses for date: 1999-01-01
+2025-09-20 16:53:59,525 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:53:59,532 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:53:59,538 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-11
+2025-09-20 16:53:59,544 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-11
+2025-09-20 16:53:59,551 - backend.db_helper - INFO - Inserting expense for date: 2024-08-12
+2025-09-20 16:53:59,557 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-12
+2025-09-20 16:53:59,565 - backend.db_helper - INFO - Inserting expense for date: 2024-08-13
+2025-09-20 16:53:59,571 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-13
+2025-09-20 16:53:59,579 - backend.db_helper - INFO - Inserting expense for date: 2024-08-14
+2025-09-20 16:53:59,586 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-14
+2025-09-20 16:53:59,592 - backend.db_helper - INFO - Inserting expense for date: 2024-08-15
+2025-09-20 16:53:59,600 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 16:53:59,606 - backend.db_helper - INFO - Fetching expense summary for date: 1990-01-01 to date: 1990-01-31
+2025-09-20 16:53:59,611 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:53:59,618 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:53:59,626 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 16:54:42,021 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 16:54:42,054 - backend.db_helper - INFO - Fetching expenses for date: 9999-08-02
+2025-09-20 16:54:42,065 - backend.db_helper - INFO - Fetching expenses for date: 1985-08-02
+2025-09-20 16:54:42,074 - backend.db_helper - INFO - Inserting expense for date: 2024-08-10
+2025-09-20 16:54:42,084 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-10
+2025-09-20 16:54:42,091 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-10
+2025-09-20 16:54:42,099 - backend.db_helper - INFO - Deleting expenses for date: 1999-01-01
+2025-09-20 16:54:42,105 - backend.db_helper - INFO - Fetching expenses for date: 1999-01-01
+2025-09-20 16:54:42,111 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:54:42,119 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:54:42,125 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-11
+2025-09-20 16:54:42,129 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-11
+2025-09-20 16:54:42,133 - backend.db_helper - INFO - Inserting expense for date: 2024-08-12
+2025-09-20 16:54:42,137 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-12
+2025-09-20 16:54:42,142 - backend.db_helper - INFO - Inserting expense for date: 2024-08-13
+2025-09-20 16:54:42,149 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-13
+2025-09-20 16:54:42,154 - backend.db_helper - INFO - Inserting expense for date: 2024-08-14
+2025-09-20 16:54:42,157 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-14
+2025-09-20 16:54:42,161 - backend.db_helper - INFO - Inserting expense for date: 2024-08-15
+2025-09-20 16:54:42,165 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 16:54:42,169 - backend.db_helper - INFO - Fetching expense summary for date: 1990-01-01 to date: 1990-01-31
+2025-09-20 16:54:42,173 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:54:42,178 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:54:42,182 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 16:55:51,656 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 16:55:51,690 - backend.db_helper - INFO - Fetching expenses for date: 9999-08-02
+2025-09-20 16:55:51,698 - backend.db_helper - INFO - Fetching expenses for date: 1985-08-02
+2025-09-20 16:55:51,705 - backend.db_helper - INFO - Inserting expense for date: 2024-08-10
+2025-09-20 16:55:51,718 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-10
+2025-09-20 16:55:51,724 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-10
+2025-09-20 16:55:51,731 - backend.db_helper - INFO - Deleting expenses for date: 1999-01-01
+2025-09-20 16:55:51,737 - backend.db_helper - INFO - Fetching expenses for date: 1999-01-01
+2025-09-20 16:55:51,743 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:55:51,750 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:55:51,757 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-11
+2025-09-20 16:55:51,765 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-11
+2025-09-20 16:55:51,771 - backend.db_helper - INFO - Inserting expense for date: 2024-08-12
+2025-09-20 16:55:51,777 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-12
+2025-09-20 16:55:51,783 - backend.db_helper - INFO - Inserting expense for date: 2024-08-13
+2025-09-20 16:55:51,790 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-13
+2025-09-20 16:55:51,797 - backend.db_helper - INFO - Inserting expense for date: 2024-08-14
+2025-09-20 16:55:51,804 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-14
+2025-09-20 16:55:51,809 - backend.db_helper - INFO - Inserting expense for date: 2024-08-15
+2025-09-20 16:55:51,813 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 16:55:51,818 - backend.db_helper - INFO - Fetching expense summary for date: 1990-01-01 to date: 1990-01-31
+2025-09-20 16:55:51,822 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:55:51,827 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:55:51,831 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 16:56:51,031 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 16:56:51,065 - backend.db_helper - INFO - Fetching expenses for date: 9999-08-02
+2025-09-20 16:56:51,071 - backend.db_helper - INFO - Fetching expenses for date: 1985-08-02
+2025-09-20 16:56:51,083 - backend.db_helper - INFO - Inserting expense for date: 2024-08-10
+2025-09-20 16:56:51,092 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-10
+2025-09-20 16:56:51,100 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-10
+2025-09-20 16:56:51,107 - backend.db_helper - INFO - Deleting expenses for date: 1999-01-01
+2025-09-20 16:56:51,112 - backend.db_helper - INFO - Fetching expenses for date: 1999-01-01
+2025-09-20 16:56:51,119 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:56:51,125 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 16:56:51,134 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-11
+2025-09-20 16:56:51,140 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-11
+2025-09-20 16:56:51,149 - backend.db_helper - INFO - Inserting expense for date: 2024-08-12
+2025-09-20 16:56:51,156 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-12
+2025-09-20 16:56:51,163 - backend.db_helper - INFO - Inserting expense for date: 2024-08-13
+2025-09-20 16:56:51,170 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-13
+2025-09-20 16:56:51,177 - backend.db_helper - INFO - Inserting expense for date: 2024-08-14
+2025-09-20 16:56:51,183 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-14
+2025-09-20 16:56:51,187 - backend.db_helper - INFO - Inserting expense for date: 2024-08-15
+2025-09-20 16:56:51,193 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 16:56:51,200 - backend.db_helper - INFO - Fetching expense summary for date: 1990-01-01 to date: 1990-01-31
+2025-09-20 16:56:51,207 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:56:51,215 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 16:56:51,222 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 17:02:22,581 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 17:02:22,622 - backend.db_helper - INFO - Fetching expenses for date: 9999-08-02
+2025-09-20 17:02:22,632 - backend.db_helper - INFO - Fetching expenses for date: 1985-08-02
+2025-09-20 17:02:22,646 - backend.db_helper - INFO - Inserting expense for date: 2024-08-10
+2025-09-20 17:02:22,654 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-10
+2025-09-20 17:02:22,661 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-10
+2025-09-20 17:02:22,669 - backend.db_helper - INFO - Deleting expenses for date: 1999-01-01
+2025-09-20 17:02:22,675 - backend.db_helper - INFO - Fetching expenses for date: 1999-01-01
+2025-09-20 17:02:22,682 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 17:02:22,690 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-20 17:02:22,698 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-11
+2025-09-20 17:02:22,705 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-11
+2025-09-20 17:02:22,710 - backend.db_helper - INFO - Inserting expense for date: 2024-08-12
+2025-09-20 17:02:22,717 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-12
+2025-09-20 17:02:22,723 - backend.db_helper - INFO - Inserting expense for date: 2024-08-13
+2025-09-20 17:02:22,730 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-13
+2025-09-20 17:02:22,737 - backend.db_helper - INFO - Inserting expense for date: 2024-08-14
+2025-09-20 17:02:22,744 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-14
+2025-09-20 17:02:22,751 - backend.db_helper - INFO - Inserting expense for date: 2024-08-15
+2025-09-20 17:02:22,758 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-20 17:02:22,763 - backend.db_helper - INFO - Fetching expense summary for date: 1990-01-01 to date: 1990-01-31
+2025-09-20 17:02:22,767 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 17:02:22,771 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-20 17:02:22,774 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-21 14:43:06,650 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-21 14:43:06,687 - backend.db_helper - INFO - Fetching expenses for date: 9999-08-02
+2025-09-21 14:43:06,696 - backend.db_helper - INFO - Fetching expenses for date: 1985-08-02
+2025-09-21 14:43:06,707 - backend.db_helper - INFO - Inserting expense for date: 2024-08-10
+2025-09-21 14:43:06,720 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-10
+2025-09-21 14:43:06,730 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-10
+2025-09-21 14:43:06,737 - backend.db_helper - INFO - Deleting expenses for date: 1999-01-01
+2025-09-21 14:43:06,743 - backend.db_helper - INFO - Fetching expenses for date: 1999-01-01
+2025-09-21 14:43:06,751 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-21 14:43:06,757 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-21 14:43:06,766 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-11
+2025-09-21 14:43:06,772 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-11
+2025-09-21 14:43:06,778 - backend.db_helper - INFO - Inserting expense for date: 2024-08-12
+2025-09-21 14:43:06,781 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-12
+2025-09-21 14:43:06,786 - backend.db_helper - INFO - Inserting expense for date: 2024-08-13
+2025-09-21 14:43:06,792 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-13
+2025-09-21 14:43:06,799 - backend.db_helper - INFO - Inserting expense for date: 2024-08-14
+2025-09-21 14:43:06,805 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-14
+2025-09-21 14:43:06,812 - backend.db_helper - INFO - Inserting expense for date: 2024-08-15
+2025-09-21 14:43:06,818 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-21 14:43:06,825 - backend.db_helper - INFO - Fetching expense summary for date: 1990-01-01 to date: 1990-01-31
+2025-09-21 14:43:06,832 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-21 14:43:06,836 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-21 14:43:06,840 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-21 14:47:41,266 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 14:47:41,317 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 14:51:35,068 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 14:51:35,112 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 14:52:10,145 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 14:52:10,163 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 14:53:14,713 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 14:53:14,749 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:19:56,761 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-21 17:19:56,795 - backend.db_helper - INFO - Fetching expenses for date: 9999-08-02
+2025-09-21 17:19:56,807 - backend.db_helper - INFO - Fetching expenses for date: 1985-08-02
+2025-09-21 17:19:56,819 - backend.db_helper - INFO - Inserting expense for date: 2024-08-10
+2025-09-21 17:19:56,826 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-10
+2025-09-21 17:19:56,837 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-10
+2025-09-21 17:19:56,847 - backend.db_helper - INFO - Deleting expenses for date: 1999-01-01
+2025-09-21 17:19:56,855 - backend.db_helper - INFO - Fetching expenses for date: 1999-01-01
+2025-09-21 17:19:56,863 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-21 17:19:56,870 - backend.db_helper - INFO - Inserting expense for date: 2024-08-11
+2025-09-21 17:19:56,877 - backend.db_helper - INFO - Deleting expenses for date: 2024-08-11
+2025-09-21 17:19:56,885 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-11
+2025-09-21 17:19:56,893 - backend.db_helper - INFO - Inserting expense for date: 2024-08-12
+2025-09-21 17:19:56,899 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-12
+2025-09-21 17:19:56,904 - backend.db_helper - INFO - Inserting expense for date: 2024-08-13
+2025-09-21 17:19:56,908 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-13
+2025-09-21 17:19:56,912 - backend.db_helper - INFO - Inserting expense for date: 2024-08-14
+2025-09-21 17:19:56,917 - backend.db_helper - INFO - Fetching expenses for date: 2024-08-14
+2025-09-21 17:19:56,922 - backend.db_helper - INFO - Inserting expense for date: 2024-08-15
+2025-09-21 17:19:56,928 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-21 17:19:56,933 - backend.db_helper - INFO - Fetching expense summary for date: 1990-01-01 to date: 1990-01-31
+2025-09-21 17:19:56,937 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-21 17:19:56,941 - backend.db_helper - INFO - Inserting expense for date: 2024-08-16
+2025-09-21 17:19:56,945 - backend.db_helper - INFO - Fetching expense summary for date: 2024-08-01 to date: 2024-08-31
+2025-09-21 17:20:31,932 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:20:31,978 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:20:53,114 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:20:53,130 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:20:53,937 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:20:53,953 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:20:53,970 - backend.db_helper - INFO - Fetching monthly expense summary for date: 2022-09-01 to date: 2025-09-21
+2025-09-21 17:21:06,796 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:21:06,811 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:21:06,826 - backend.db_helper - INFO - Fetching expense summary for date: 2025-09-21 to date: 2025-09-21
+2025-09-21 17:21:12,953 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:21:12,969 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:21:13,636 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:21:13,650 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:21:13,665 - backend.db_helper - INFO - Fetching expense summary for date: 2021-09-21 to date: 2025-09-21
+2025-09-21 17:22:53,279 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:22:53,305 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:22:53,322 - backend.db_helper - INFO - Fetching monthly expense summary for date: 2022-09-01 to date: 2025-09-21
+2025-09-21 17:23:18,721 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:23:18,750 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:23:19,753 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:23:19,778 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:23:19,794 - backend.db_helper - INFO - Fetching monthly expense summary for date: 2019-09-01 to date: 2025-09-21
+2025-09-21 17:23:48,325 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:23:48,341 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:23:48,357 - backend.db_helper - INFO - Fetching expense summary for date: 2021-09-21 to date: 2025-09-21
+2025-09-21 17:26:19,962 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:26:20,078 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:26:27,373 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:26:27,393 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:26:28,444 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:26:28,458 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:26:28,478 - backend.db_helper - INFO - Fetching monthly expense summary for date: 2023-09-01 to date: 2025-09-21
+2025-09-21 17:29:34,408 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:29:34,451 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:29:36,221 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:29:36,236 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:29:36,253 - backend.db_helper - INFO - Fetching monthly expense summary for date: 2023-09-01 to date: 2025-09-21
+2025-09-21 17:29:51,713 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:29:51,731 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:29:52,400 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:29:52,414 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:29:52,429 - backend.db_helper - INFO - Fetching monthly expense summary for date: 2020-09-01 to date: 2025-09-21
+2025-09-21 17:30:10,017 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:30:10,032 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 17:30:10,046 - backend.db_helper - INFO - Fetching expense summary for date: 2025-09-21 to date: 2025-09-21
+2025-09-21 21:04:43,277 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:04:43,393 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:04:48,819 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-09
+2025-09-21 21:05:00,070 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-01
+2025-09-21 21:05:00,090 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:05:07,886 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-13
+2025-09-21 21:05:16,069 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-07
+2025-09-21 21:05:16,084 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:05:19,375 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:05:19,397 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:05:25,527 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:05:25,549 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:05:25,572 - backend.db_helper - INFO - Fetching expense summary for date: 2025-09-21 to date: 2025-09-21
+2025-09-21 21:05:30,727 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:05:30,751 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:05:31,493 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:05:31,512 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:05:31,533 - backend.db_helper - INFO - Fetching expense summary for date: 2023-09-01 to date: 2025-09-21
+2025-09-21 21:05:37,928 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:05:37,949 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:05:38,954 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:05:38,976 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:05:38,993 - backend.db_helper - INFO - Fetching monthly expense summary for date: 2025-09-03 to date: 2025-09-21
+2025-09-21 21:05:45,164 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:05:45,188 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:05:46,727 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:05:46,749 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:05:46,767 - backend.db_helper - INFO - Fetching monthly expense summary for date: 2023-09-01 to date: 2025-09-21
+2025-09-21 21:07:39,650 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:07:39,694 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:07:39,709 - backend.db_helper - INFO - Fetching monthly expense summary for date: 2023-09-01 to date: 2025-09-21
+2025-09-21 21:08:03,497 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:08:03,518 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-10
+2025-09-21 21:08:05,918 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:08:05,942 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:08:09,703 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-01
+2025-09-21 21:08:09,717 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:08:11,615 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:08:11,636 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:08:13,620 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-17
+2025-09-21 21:08:13,634 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:08:16,143 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:08:16,156 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:08:21,431 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-18
+2025-09-21 21:08:21,445 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:08:32,712 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-20
+2025-09-21 21:08:32,726 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:08:39,657 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-22
+2025-09-21 21:08:39,671 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:08:46,129 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-22
+2025-09-21 21:08:46,142 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:08:46,962 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-22
+2025-09-21 21:08:46,976 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:08:46,991 - backend.db_helper - INFO - Fetching expense summary for date: 2023-09-11 to date: 2025-09-21
+2025-09-21 21:08:56,131 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-22
+2025-09-21 21:08:56,143 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-18
+2025-09-21 21:09:04,848 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-22
+2025-09-21 21:09:04,861 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:09:08,649 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:09:08,664 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:09:11,552 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-22
+2025-09-21 21:09:11,568 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:09:13,665 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-23
+2025-09-21 21:09:13,685 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:09:15,710 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-24
+2025-09-21 21:09:15,726 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:09:17,854 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-25
+2025-09-21 21:09:17,868 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:09:19,752 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-26
+2025-09-21 21:09:19,765 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:09:21,472 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-03
+2025-09-21 21:09:21,487 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:09:23,185 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-08
+2025-09-21 21:09:23,205 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:09:25,994 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-10
+2025-09-21 21:09:26,009 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:09:27,919 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-18
+2025-09-21 21:09:27,933 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:09:29,729 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:09:29,749 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:09:33,202 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:09:33,223 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-09
+2025-09-21 21:09:34,874 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:09:34,895 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-11
+2025-09-21 21:09:37,094 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:09:37,120 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:09:38,863 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:09:38,885 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-22
+2025-09-21 21:09:40,809 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:09:40,831 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-20
+2025-09-21 21:09:42,939 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:09:42,960 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-25
+2025-09-21 21:09:44,696 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:09:44,717 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-30
+2025-09-21 21:09:47,036 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:09:47,057 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-29
+2025-09-21 21:09:49,192 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:09:49,213 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-28
+2025-09-21 21:09:50,863 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:09:50,886 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-01
+2025-09-21 21:09:52,438 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:09:52,460 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-02
+2025-09-21 21:09:54,282 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:09:54,303 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-03
+2025-09-21 21:09:56,081 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:09:56,102 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-04
+2025-09-21 21:09:57,632 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:09:57,653 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-05
+2025-09-21 21:09:59,047 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:09:59,069 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-06
+2025-09-21 21:10:02,403 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:10:02,426 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-08
+2025-09-21 21:10:05,593 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:10:05,618 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-09
+2025-09-21 21:10:07,650 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:10:07,671 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-10
+2025-09-21 21:10:10,496 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:10:10,517 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-11
+2025-09-21 21:10:12,289 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:10:12,310 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-12
+2025-09-21 21:10:13,921 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:10:13,941 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-13
+2025-09-21 21:10:15,683 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:10:15,706 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-14
+2025-09-21 21:10:17,540 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:10:17,562 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-15
+2025-09-21 21:10:19,357 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:10:19,382 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-16
+2025-09-21 21:10:22,371 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-19
+2025-09-21 21:10:22,392 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-17
+2025-09-21 21:16:51,632 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:16:51,683 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:16:54,708 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-02
+2025-09-21 21:16:54,724 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:16:57,908 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-01
+2025-09-21 21:16:57,923 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:17:00,071 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-18
+2025-09-21 21:17:00,092 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:17:02,016 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-23
+2025-09-21 21:17:02,038 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:17:15,818 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-23
+2025-09-21 21:17:15,841 - backend.db_helper - INFO - Deleting expenses for date: 2025-09-23
+2025-09-21 21:17:15,856 - backend.db_helper - INFO - Inserting expense for date: 2025-09-23
+2025-09-21 21:17:15,876 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:18:01,548 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-23
+2025-09-21 21:18:01,563 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:18:01,588 - backend.db_helper - INFO - Deleting expenses for date: 2025-09-21
+2025-09-21 21:18:01,600 - backend.db_helper - INFO - Inserting expense for date: 2025-09-21
+2025-09-21 21:28:32,474 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-23
+2025-09-21 21:28:32,514 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:28:55,744 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-23
+2025-09-21 21:28:55,761 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:28:55,775 - backend.db_helper - INFO - Deleting expenses for date: 2025-09-21
+2025-09-21 21:28:55,795 - backend.db_helper - INFO - Inserting expense for date: 2025-09-21
+2025-09-21 21:29:16,360 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-23
+2025-09-21 21:29:16,375 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:29:16,389 - backend.db_helper - INFO - Deleting expenses for date: 2025-09-21
+2025-09-21 21:30:44,229 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-23
+2025-09-21 21:30:44,288 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-21
+2025-09-21 21:30:47,130 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-23
+2025-09-21 21:30:47,144 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-16
+2025-09-21 21:33:43,935 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-23
+2025-09-21 21:33:43,968 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-16
+2025-09-21 21:33:55,573 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-23
+2025-09-21 21:33:55,590 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-16
+2025-09-21 21:33:55,611 - backend.db_helper - INFO - Deleting expenses for date: 2025-09-16
+2025-09-21 21:34:04,635 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-23
+2025-09-21 21:34:04,651 - backend.db_helper - INFO - Fetching expenses for date: 2025-09-16

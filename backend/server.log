@@ -1,0 +1,337 @@
+2025-09-19 14:27:40,427 - __main__ - INFO - Fetching expenses for date: 2024-08-01
+2025-09-19 14:27:40,464 - __main__ - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-06
+2025-09-19 14:28:38,284 - __main__ - INFO - Fetching expenses for date: 2024-08-05
+2025-09-19 14:28:38,299 - __main__ - INFO - Fetching expense summary for date: 2024-08-20 to date: 2024-08-06
+2025-09-19 14:47:00,824 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-19 14:49:06,504 - db_helper - INFO - Deleting expenses for date: 2024-08-06
+2025-09-19 14:49:06,522 - db_helper - INFO - Inserting expense for date: 2024-08-06
+2025-09-19 14:49:06,532 - db_helper - INFO - Inserting expense for date: 2024-08-06
+2025-09-19 15:37:26,551 - __main__ - INFO - Fetching expenses for date: 2024-08-05
+2025-09-19 15:37:26,569 - __main__ - INFO - Fetching expense summary for date: 2024-08-06 to date: 2024-08-20
+2025-09-19 15:37:36,006 - __main__ - INFO - Fetching expenses for date: 2024-08-05
+2025-09-19 15:37:36,019 - __main__ - INFO - Fetching expense summary for date: 2024-08-06 to date: 2024-08-20
+2025-09-20 08:40:54,215 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:47:39,579 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:48:01,298 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:48:34,357 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:50:49,600 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:51:01,951 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:51:57,474 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:52:07,770 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:52:20,227 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:53:05,662 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:53:31,797 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:54:22,182 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:54:32,833 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:54:41,888 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:54:55,387 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:56:29,678 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:57:12,965 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:57:20,020 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:58:01,887 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 08:58:40,200 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:00:12,235 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:01:06,267 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:01:35,135 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:03:54,682 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:04:27,186 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:05:22,740 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:07:08,685 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:08:05,761 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:08:51,763 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:09:49,169 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:10:48,525 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:11:25,182 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:13:41,899 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:14:45,748 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 09:14:47,807 - db_helper - INFO - Fetching expenses for date: 2024-08-08
+2025-09-20 09:14:50,609 - db_helper - INFO - Fetching expenses for date: 2024-08-05
+2025-09-20 09:18:08,275 - db_helper - INFO - Fetching expenses for date: 2024-08-05
+2025-09-20 09:18:19,642 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:19:16,423 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:19:54,993 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:20:07,904 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:20:46,131 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:22:01,350 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:23:43,473 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:25:40,897 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:26:44,103 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:27:22,229 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:27:55,581 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:28:06,000 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 09:28:22,258 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 09:28:24,928 - db_helper - INFO - Fetching expenses for date: 2024-08-08
+2025-09-20 09:28:27,332 - db_helper - INFO - Fetching expenses for date: 2024-08-10
+2025-09-20 09:28:29,382 - db_helper - INFO - Fetching expenses for date: 2024-08-22
+2025-09-20 09:28:31,658 - db_helper - INFO - Fetching expenses for date: 2024-08-21
+2025-09-20 09:28:33,579 - db_helper - INFO - Fetching expenses for date: 2024-08-24
+2025-09-20 09:28:35,830 - db_helper - INFO - Fetching expenses for date: 2024-08-18
+2025-09-20 09:29:13,899 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 09:30:51,954 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 09:31:47,788 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 09:32:48,940 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 09:35:42,119 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 09:36:26,501 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 09:48:55,586 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 09:49:02,571 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 09:49:20,582 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 09:49:29,131 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 09:50:12,509 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 09:58:25,085 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 09:59:05,437 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 09:59:46,947 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 10:00:01,819 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 10:01:30,615 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 10:02:20,113 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 10:02:22,277 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 10:02:37,985 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 10:02:38,008 - db_helper - INFO - Deleting expenses for date: 2024-08-07
+2025-09-20 10:03:48,032 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 10:03:52,978 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 10:03:53,000 - db_helper - INFO - Deleting expenses for date: 2024-08-07
+2025-09-20 10:04:41,537 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 10:04:44,644 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 10:04:44,665 - db_helper - INFO - Deleting expenses for date: 2024-08-07
+2025-09-20 10:05:06,453 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 10:05:09,326 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 10:05:09,347 - db_helper - INFO - Deleting expenses for date: 2024-08-07
+2025-09-20 10:05:09,354 - db_helper - INFO - Inserting expense for date: 2024-08-07
+2025-09-20 10:05:52,318 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 10:31:46,113 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 10:41:49,286 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 10:42:41,228 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 10:43:54,071 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 13:40:14,306 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 13:49:00,841 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 13:50:38,422 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 13:50:51,826 - db_helper - INFO - Fetching expenses for date: 2024-08-07
+2025-09-20 13:51:01,771 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 13:51:49,017 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 13:55:17,730 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 13:55:46,596 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 13:55:51,110 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 13:55:58,518 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 13:56:37,471 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 13:58:26,173 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 13:59:58,480 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 14:00:23,267 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 14:07:46,202 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 14:07:50,785 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 14:07:50,809 - db_helper - INFO - Fetching expense summary for date: 2025-09-20 to date: 2025-09-20
+2025-09-20 14:07:59,468 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 14:08:03,543 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 14:08:06,578 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 14:08:08,078 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 14:08:09,994 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 14:08:11,282 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 14:08:11,299 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-06
+2025-09-20 14:16:15,097 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 14:16:16,462 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 14:16:23,084 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:16:23,098 - db_helper - INFO - Fetching expense summary for date: 2025-09-20 to date: 2025-09-20
+2025-09-20 14:16:28,822 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:16:30,666 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:16:32,846 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:16:38,557 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:16:40,520 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:16:41,853 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:16:43,259 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:16:43,272 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-06
+2025-09-20 14:16:57,775 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:17:01,787 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:17:01,801 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-06
+2025-09-20 14:19:57,747 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:20:05,637 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:20:05,653 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-06
+2025-09-20 14:20:36,732 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:20:45,297 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:20:45,312 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-06
+2025-09-20 14:21:47,601 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:22:01,432 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:22:22,551 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:23:29,050 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:23:43,564 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:23:49,984 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:23:51,162 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:23:51,175 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:24:18,979 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:24:23,433 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:24:23,449 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:24:30,090 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:24:37,168 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:24:41,448 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:24:41,464 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:25:12,034 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:25:14,291 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:25:14,304 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:25:49,969 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:26:53,011 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:27:17,874 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:27:17,890 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:27:38,627 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:27:44,904 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:27:44,919 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:29:20,351 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:29:34,886 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:29:34,907 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:30:15,836 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:30:31,799 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:30:40,222 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:30:40,236 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:32:34,826 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:33:06,443 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:34:19,057 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:34:34,277 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:34:40,449 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:34:41,683 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:34:41,697 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:35:58,861 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:36:00,414 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:36:00,446 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:36:07,089 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:36:08,382 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:36:08,403 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:37:58,042 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:37:59,786 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:37:59,800 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:39:15,405 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:39:37,567 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:40:13,668 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:40:42,642 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:40:56,825 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:40:56,846 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:46:03,326 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:46:13,003 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:46:15,485 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:46:15,498 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:46:18,178 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:46:19,737 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:46:19,750 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:46:39,439 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:46:42,014 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:46:42,031 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:47:02,965 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:47:28,420 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:47:38,232 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:47:42,473 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:47:42,487 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:48:03,391 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:48:05,164 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:48:05,178 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:48:11,937 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:48:14,000 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:48:14,015 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-20 14:50:28,967 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:50:38,130 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 14:50:40,167 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 15:31:59,833 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-20 15:40:04,715 - db_helper - INFO - Fetching expenses for date: 9999-08-06
+2025-09-20 15:40:12,176 - db_helper - INFO - Fetching expenses for date: 9999-08-06
+2025-09-20 15:40:12,198 - db_helper - INFO - Deleting expenses for date: 9999-08-06
+2025-09-20 15:40:59,841 - db_helper - INFO - Fetching expenses for date: 9999-08-02
+2025-09-20 15:41:06,241 - db_helper - INFO - Fetching expenses for date: 9999-08-02
+2025-09-20 15:42:21,337 - db_helper - INFO - Fetching expenses for date: 9999-08-02
+2025-09-20 15:42:27,717 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-20 15:48:25,901 - __main__ - INFO - Fetching expenses for date: 2024-08-05
+2025-09-20 15:48:25,916 - __main__ - INFO - Fetching expense summary for date: 2024-08-06 to date: 2024-08-20
+2025-09-21 12:22:01,376 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 12:22:21,947 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-21 12:22:33,572 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-21 12:22:36,289 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-21 12:22:36,313 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2025-09-21
+2025-09-21 12:30:17,490 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-21 12:30:17,531 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2025-09-21
+2025-09-21 12:30:33,160 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-21 12:30:34,940 - db_helper - INFO - Fetching expenses for date: 2024-08-02
+2025-09-21 12:30:34,958 - db_helper - INFO - Fetching expense summary for date: 2024-08-02 to date: 2024-08-15
+2025-09-21 12:31:16,624 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 12:34:11,173 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 12:38:48,981 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 12:39:55,388 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 12:40:03,247 - db_helper - INFO - Fetching expenses for date: 2024-08-01
+2025-09-21 12:40:05,973 - db_helper - INFO - Fetching expenses for date: 2024-08-21
+2025-09-21 12:41:38,968 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 12:42:01,711 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 12:51:20,065 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 12:52:58,882 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 12:52:58,910 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 12:54:32,319 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 12:54:32,341 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 13:08:39,367 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:08:39,399 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 13:10:24,226 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:10:24,261 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 13:12:24,584 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:12:24,623 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 13:14:34,577 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:14:34,614 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 13:14:46,110 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:14:46,133 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:17:52,111 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:17:52,135 - db_helper - INFO - Fetching expenses for date: 2024-08-06
+2025-09-21 13:17:55,111 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:17:55,132 - db_helper - INFO - Fetching expenses for date: 2024-08-21
+2025-09-21 13:18:38,541 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:18:38,564 - db_helper - INFO - Deleting expenses for date: 2024-08-29
+2025-09-21 13:18:38,574 - db_helper - INFO - Inserting expense for date: 2024-08-29
+2025-09-21 13:18:38,597 - db_helper - INFO - Inserting expense for date: 2024-08-29
+2025-09-21 13:18:38,605 - db_helper - INFO - Fetching expenses for date: 2024-08-21
+2025-09-21 13:19:08,544 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:19:08,559 - db_helper - INFO - Fetching expenses for date: 2024-08-21
+2025-09-21 13:19:16,138 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:19:16,154 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:19:25,958 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:19:25,972 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:19:25,985 - db_helper - INFO - Deleting expenses for date: 2024-08-29
+2025-09-21 13:19:25,994 - db_helper - INFO - Inserting expense for date: 2024-08-29
+2025-09-21 13:19:26,002 - db_helper - INFO - Inserting expense for date: 2024-08-29
+2025-09-21 13:19:38,774 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:19:38,788 - db_helper - INFO - Fetching expenses for date: 2024-08-09
+2025-09-21 13:19:45,102 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:19:45,115 - db_helper - INFO - Fetching expenses for date: 2024-08-09
+2025-09-21 13:19:45,129 - db_helper - INFO - Fetching expense summary for date: 2025-09-21 to date: 2025-09-21
+2025-09-21 13:19:56,403 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:19:56,418 - db_helper - INFO - Fetching expenses for date: 2024-08-09
+2025-09-21 13:19:57,259 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 13:19:57,271 - db_helper - INFO - Fetching expenses for date: 2024-08-09
+2025-09-21 13:19:57,282 - db_helper - INFO - Fetching expense summary for date: 2024-08-06 to date: 2025-09-21
+2025-09-21 13:58:29,374 - __main__ - INFO - Fetching monthly expense summary for date: 2024-08-06 to date: 2024-08-20
+2025-09-21 13:58:43,255 - __main__ - INFO - Fetching monthly expense summary for date: 2023-08-06 to date: 2025-08-20
+2025-09-21 14:13:32,719 - db_helper - INFO - Fetching monthly expense summary for date: 2024-08-02 to date: 2024-08-07
+2025-09-21 14:13:43,308 - db_helper - INFO - Fetching monthly expense summary for date: 2024-08-02 to date: 2025-08-07
+2025-09-21 14:13:51,393 - db_helper - INFO - Fetching monthly expense summary for date: 2023-08-02 to date: 2025-08-07
+2025-09-21 14:19:21,231 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 14:19:21,257 - db_helper - INFO - Fetching expenses for date: 2024-08-09
+2025-09-21 14:20:09,454 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 14:20:09,472 - db_helper - INFO - Fetching expenses for date: 2024-08-09
+2025-09-21 14:20:59,941 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 14:20:59,965 - db_helper - INFO - Fetching expenses for date: 2024-08-09
+2025-09-21 14:21:02,187 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 14:21:02,201 - db_helper - INFO - Fetching expenses for date: 2024-08-09
+2025-09-21 14:21:02,220 - db_helper - INFO - Fetching monthly expense summary for date: 2025-09-21 to date: 2025-09-21
+2025-09-21 14:21:09,144 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 14:21:09,160 - db_helper - INFO - Fetching expenses for date: 2024-08-09
+2025-09-21 14:21:09,959 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 14:21:09,973 - db_helper - INFO - Fetching expenses for date: 2024-08-09
+2025-09-21 14:21:09,986 - db_helper - INFO - Fetching monthly expense summary for date: 2023-09-01 to date: 2025-09-21
+2025-09-21 14:21:42,809 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 14:21:42,822 - db_helper - INFO - Fetching expenses for date: 2024-08-09
+2025-09-21 14:21:42,840 - db_helper - INFO - Fetching monthly expense summary for date: 2023-09-01 to date: 2025-09-21
+2025-09-21 14:22:20,630 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 14:22:20,648 - db_helper - INFO - Fetching expenses for date: 2024-08-09
+2025-09-21 14:22:20,663 - db_helper - INFO - Fetching monthly expense summary for date: 2023-09-01 to date: 2025-09-21
+2025-09-21 14:29:54,328 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 14:29:54,360 - db_helper - INFO - Fetching expenses for date: 2024-08-09
+2025-09-21 14:29:56,236 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 14:29:56,250 - db_helper - INFO - Fetching expenses for date: 2024-08-09
+2025-09-21 14:29:56,262 - db_helper - INFO - Fetching monthly expense summary for date: 2023-09-01 to date: 2025-09-21
+2025-09-21 14:30:14,722 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 14:30:14,735 - db_helper - INFO - Fetching expenses for date: 2024-08-09
+2025-09-21 14:30:14,748 - db_helper - INFO - Fetching monthly expense summary for date: 2023-09-01 to date: 2025-09-21
+2025-09-21 14:30:41,084 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 14:30:41,111 - db_helper - INFO - Fetching expenses for date: 2024-08-09
+2025-09-21 14:30:42,530 - db_helper - INFO - Fetching expenses for date: 2024-08-29
+2025-09-21 14:30:42,549 - db_helper - INFO - Fetching expenses for date: 2024-08-09
+2025-09-21 14:30:42,565 - db_helper - INFO - Fetching monthly expense summary for date: 2023-09-01 to date: 2025-09-21
+2025-09-21 14:32:44,558 - __main__ - INFO - Fetching monthly expense summary for date: 2023-08-06 to date: 2025-08-20
+2025-09-21 14:33:06,369 - __main__ - INFO - Fetching monthly expense summary for date: 2023-08-06 to date: 2025-08-20
